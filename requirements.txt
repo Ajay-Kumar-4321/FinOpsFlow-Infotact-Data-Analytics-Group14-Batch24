@@ -1,0 +1,10 @@
+pandas
+numpy
+pyarrow
+pyodbc
+sqlalchemy
+scikit-learn
+matplotlib
+faker
+requests
+jupyter

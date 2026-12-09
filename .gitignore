@@ -1,18 +1,31 @@
-# Generated data (regenerate with src/generate_mock_data.py)
-data/raw/*.csv
-data/parquet/*.parquet
-
 # Python
-.venv/
 __pycache__/
 *.pyc
+.venv/
+venv/
+
+# Jupyter
 .ipynb_checkpoints/
 
-# DuckDB databases
-*.duckdb
-*.duckdb.wal
+# Generated datasets
+data/raw/
+data/parquet/
+data/telemetry/
+*.parquet
 
-# OS / editor
+# SQL Server database files
+*.mdf
+*.ldf
+*.bak
+
+# Credentials
+.env
+.env.*
+*.pem
+
+# Power BI temporary files
+*.pbix.tmp
+
+# System files
+Thumbs.db
 .DS_Store
-.vscode/
-.idea/
