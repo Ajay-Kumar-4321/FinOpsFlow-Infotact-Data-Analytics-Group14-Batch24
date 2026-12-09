@@ -1,0 +1,21 @@
+#!/bin/sh
+# Commit gate: refuse commits the internship rules classify as INVALID.
+#   - empty commit (nothing staged / no diff)
+#   - single-character change
+# Merge commits do not run this hook.
+# Bypass is deliberately possible (--no-verify) for genuine emergencies.
+
+staged=$(git diff --cached --stat | wc -l)
+if [ "$staged" -eq 0 ]; then
+    echo "commit-gate: EMPTY commit blocked (invalid per internship GitHub rules)." >&2
+    exit 1
+fi
+
+changed=$(git diff --cached --numstat | awk 'NF==3 && $1 != "-" {a+=$1; d+=$2} END {print a+d+0}')
+if [ "$changed" -le 1 ]; then
+    echo "commit-gate: SINGLE-CHARACTER change blocked (invalid per internship GitHub rules)." >&2
+    echo "              add real content, or bypass with --no-verify if this is intentional." >&2
+    exit 1
+fi
+
+exit 0
