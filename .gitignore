@@ -1,0 +1,18 @@
+# Generated data (regenerate with src/generate_mock_data.py)
+data/raw/*.csv
+data/parquet/*.parquet
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# DuckDB databases
+*.duckdb
+*.duckdb.wal
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
