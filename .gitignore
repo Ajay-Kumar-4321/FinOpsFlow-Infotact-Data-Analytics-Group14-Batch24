@@ -1,31 +1,30 @@
 # Python
 __pycache__/
 *.pyc
-.venv/
-venv/
-
-# Jupyter
 .ipynb_checkpoints/
 
-# Generated datasets
-data/raw/
-data/parquet/
-data/telemetry/
-*.parquet
+# Virtual environments
+venv/
+.venv/
+
+# Credentials
+.env
+.env.*
+!.env.example
 
 # SQL Server database files
 *.mdf
 *.ldf
 *.bak
 
-# Credentials
-.env
-.env.*
-*.pem
+# Cloud billing datasets
+datasets/raw/*
+datasets/processed/*
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
 
-# Power BI temporary files
-*.pbix.tmp
-
-# System files
+# Temporary files
+*.tmp
+*.log
 Thumbs.db
 .DS_Store
