@@ -29,3 +29,7 @@ data/telemetry/
 # System files
 Thumbs.db
 .DS_Store
+data/*.duckdb
+data/processed/*.csv
+data/*.duckdb
+data/processed/*.csv

@@ -1,51 +1,58 @@
-# FinOpsFlow — Cloud Cost Intelligence & Unit Economics Engine
+FinOpsFlow
 
-Infotact Solutions internship project (Batch 14, Team 1).
-**Domain:** FinOps / Cloud Cost Analytics · **Spec:** FOCUS 1.0
+Cloud Cost Intelligence & Unit Economics Engine
 
-## What this repo is
+Project Overview
 
-A pipeline that ingests multi-cloud billing data (mock AWS CUR + Azure billing),
-normalizes it to the [FOCUS 1.0](https://focus.finops.org/) schema, joins it with
-product telemetry (Daily Active Users), and exposes unit economics ("cost per
-premium user", "cost per unit") through an OLAP engine and a dashboard.
+FinOpsFlow is a cloud cost analytics solution designed to analyze cloud billing data, monitor expenditure, identify cost optimization opportunities and calculate unit economics.
 
-## Week plan (from PROJECT DOCUMENT, Vol. IV)
+Domain
 
-| Week | Deliverable |
-|---|---|
-| W1 | Billing ingestion → local Parquet; OLAP setup (DuckDB / ClickHouse) |
-| W2 | FOCUS normalization (`lineItem/UnblendedCost` → `EffectiveCost`); dbt SQL models by Day / Account / ServiceCategory |
-| W3 | Unit-economics join with Daily Active Users; Superset dashboard scaffolding |
-| W4 | Anomaly detection (Isolation Forest) + webhook; Sankey diagram → Cost per Unit |
+FinOps (Financial Operations) & Cloud Cost Analytics.
 
-**Mid-review checks:** AWS EC2 and Azure VM map to the identical FOCUS schema;
-`SUM(EffectiveCost) GROUP BY month` over 10 M rows < 1 s in ClickHouse.
+Objectives
 
-## Structure
+- Collect and process cloud billing datasets.
+- Standardize billing data from multiple cloud providers.
+- Analyze cloud expenditure using SQL.
+- Calculate cost per user and other unit economics metrics.
+- Develop interactive dashboards.
+- Identify cost optimization opportunities.
 
-```
-src/        pipeline code (data generator, ingestion, FOCUS normalization)
-data/raw/   generated source CSVs (git-ignored)
-data/parquet/ normalized Parquet files (git-ignored)
-sql/        ad-hoc and dbt SQL
-notebooks/  exploration
-reports/    deliverables (report, PPT)
-docs/       notes and references
-```
+Proposed Technology Stack
 
-## Quickstart
+- SQL Server Management Studio
+- Python
+- Jupyter Notebook
+- Power BI
+- Git and GitHub
 
-```bash
-python3 -m venv .venv && .venv/bin/pip install duckdb pyarrow
-.venv/bin/python src/generate_mock_data.py          # creates data/raw/*.csv
-.venv/bin/python src/ingest.py                      # CSV -> Parquet + checks
-```
+Technology substitutions are subject to internship requirements and approval.
 
-## Working agreement (team)
+Project Structure
 
-- `main` only receives merged, reviewed work. Each member commits to their **own branch** (`member-<name>`).
-- One meaningful commit per day minimum; no empty or one-character commits.
-- The Team Lead merges member branches into `main`.
+Folder| Purpose
+datasets| Raw and processed datasets
+docs| Project documentation
+notebooks| Data cleaning and analysis
+sql| Database scripts and analytical queries
+powerbi| Interactive dashboards
+reports| Project reports
+scripts| Automation scripts
+src| Python source code
 
-> Company documents (handbook, assignment letter) are confidential and must never be committed here.
+Team
+
+- Team Leader: Ajay Kumar
+- Group: 14
+- Batch: 24
+- Organization: Infotact
+
+GitHub Workflow
+
+- The main branch contains approved project work.
+- Every member works on their respective branch.
+- Members commit and push meaningful progress regularly.
+- Completed tasks are submitted through pull requests.
+- The team leader reviews and merges approved contributions.
+- Members synchronize their branches with main regularly.
