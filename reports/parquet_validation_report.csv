@@ -1,0 +1,16 @@
+Validation_Test,Status
+Parquet File Availability,PASS
+Cloud Billing Record Count,PASS
+Business Usage Record Count,PASS
+Cloud Billing Missing Values,PASS
+Business Usage Missing Values,PASS
+Cloud Billing Duplicate Records,PASS
+Duplicate Customer-Date Records,PASS
+Total Cloud Expenditure,PASS
+Negative Cloud Costs,PASS
+Cloud Provider Count,PASS
+Unique Customer Count,PASS
+Business Transaction Count,PASS
+Billing Date Coverage,PASS
+Currency Validation,PASS
+Service Category Count,PASS

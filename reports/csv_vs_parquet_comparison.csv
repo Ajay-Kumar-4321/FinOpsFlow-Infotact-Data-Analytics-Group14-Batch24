@@ -1,0 +1,7 @@
+Dataset,CSV_Size_KB,Parquet_Size_KB,Storage_Savings_Percentage,Compression_Ratio,CSV_Read_Time_ms,Parquet_Read_Time_ms,Speedup
+AWS Billing,1119.852,248.877,77.776,4.5,21.074,12.172,1.731
+Azure Billing,1162.732,244.207,78.997,4.761,14.615,9.09,1.608
+GCP Billing,1126.873,252.965,77.552,4.455,13.852,8.948,1.548
+Business Usage,418.368,50.402,87.953,8.301,14.173,8.873,1.597
+Unified Cloud Billing,3847.679,665.861,82.694,5.778,54.924,139.175,0.395
+Cleaned Business Usage,418.368,50.427,87.947,8.297,10.259,25.161,0.408
