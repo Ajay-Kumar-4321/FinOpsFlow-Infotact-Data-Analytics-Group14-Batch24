@@ -5,5 +5,9 @@ seaborn
 sqlalchemy
 pyodbc
 jupyter
+<<<<<<< HEAD
 openpyxl
 pyarrow
+=======
+openpyxl
+>>>>>>> origin/main
