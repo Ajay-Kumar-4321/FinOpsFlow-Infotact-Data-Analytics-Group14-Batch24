@@ -1,0 +1,18 @@
+Validation_Test,Status
+Record Count,PASS
+Column Count,PASS
+Row Group Count,PASS
+Schema Consistency,PASS
+Missing Values,PASS
+Negative Costs,PASS
+Negative Usage,PASS
+Cost Calculation Accuracy,PASS
+Valid Resource IDs,PASS
+Unique Resource Count,PASS
+Cloud Provider Count,PASS
+Service Category Count,PASS
+Department Count,PASS
+Billing Date Coverage,PASS
+Currency Validation,PASS
+Compression Validation,PASS
+Provider Distribution,PASS

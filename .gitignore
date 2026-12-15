@@ -28,3 +28,7 @@ datasets/processed/*
 *.log
 Thumbs.db
 .DS_Store
+
+# Large-scale generated datasets
+datasets/large_scale/*
+!datasets/large_scale/.gitkeep

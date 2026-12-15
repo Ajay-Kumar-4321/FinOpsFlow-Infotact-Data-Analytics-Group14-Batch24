@@ -1,0 +1,11 @@
+Metric,Value,Unit
+Total Records,1000000.0,Rows
+File Size,22.621379,MB
+Generation Time,17.052911,Seconds
+Validation Time,23.16045,Seconds
+Generation Throughput,58641.01546,Rows/Second
+Validation Throughput,43177.0538,Rows/Second
+Selective Column Reading,0.229589,Seconds
+Provider Cost Aggregation,0.15807,Seconds
+Monthly Cost Aggregation,21.508408,Seconds
+Storage per Record,23.720235,Bytes
