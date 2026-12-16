@@ -1,0 +1,21 @@
+Validation_Test,Status
+Record Count,PASS
+Financial Reconciliation,PASS
+Cloud Provider Count,PASS
+Unique Resource Count,PASS
+Service Category Count,PASS
+Department Count,PASS
+Billing Days,PASS
+Start Date,PASS
+End Date,PASS
+Monthly Aggregation Reconciliation,PASS
+Optimized Query Reconciliation,PASS
+Native Table Record Count,PASS
+Native Table Financial Reconciliation,PASS
+Native Monthly Result Consistency,PASS
+Aggregate Table Row Count,PASS
+Aggregate Records Reconciliation,PASS
+Aggregate Financial Reconciliation,PASS
+Aggregate Monthly Result Consistency,PASS
+PyArrow Financial Reconciliation,PASS
+Cross-Engine Monthly Reconciliation,PASS

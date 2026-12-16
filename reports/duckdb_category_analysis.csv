@@ -1,0 +1,7 @@
+ServiceCategory,TotalRecords,TotalCost,AverageCost
+Analytics,166110,10579191.42,63.69
+Storage,166932,4615843.15,27.65
+Networking,165827,4413101.32,26.61
+Database,166872,3287239.56,19.7
+Compute,166590,2095815.22,12.58
+Serverless,167669,46541.53,0.28

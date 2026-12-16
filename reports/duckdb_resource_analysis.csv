@@ -1,0 +1,11 @@
+ResourceID,CloudProvider,ServiceName,BillingRecords,TotalCost
+AWS-Redshift-0150,AWS,Redshift,166,21147.85
+AWS-Redshift-0336,AWS,Redshift,150,18757.27
+AWS-Redshift-0078,AWS,Redshift,137,18462.98
+Azure-Azure-Synapse-Analytics-0260,Azure,Azure Synapse Analytics,137,18384.22
+AWS-Redshift-0246,AWS,Redshift,146,18353.41
+AWS-Redshift-0314,AWS,Redshift,146,18188.86
+AWS-Redshift-0198,AWS,Redshift,150,18184.99
+AWS-Redshift-0497,AWS,Redshift,137,18183.82
+AWS-Redshift-0083,AWS,Redshift,149,18106.83
+Azure-Azure-Synapse-Analytics-0082,Azure,Azure Synapse Analytics,152,17992.81

@@ -1,0 +1,10 @@
+Configuration,Value
+Operating_System,Windows
+OS_Version,11
+Processor,"AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD"
+CPU_Threads,8
+Python_Version,3.14.2
+DuckDB_Version,2.0.1
+DuckDB_Threads,4
+Dataset_Records,1000000
+Benchmark_Date,2026-12-16T19:25:55.702696

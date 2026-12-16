@@ -1,0 +1,11 @@
+CloudProvider,Region,TotalCost
+AWS,us-west-2,2815131.47
+AWS,ap-south-1,2494767.88
+AWS,eu-west-1,2375965.34
+AWS,us-east-1,2351610.44
+Azure,westeurope,2241878.7
+Azure,westus2,2177566.2
+Azure,centralindia,2173113.05
+Azure,eastus,2121466.61
+GCP,us-central1,1610099.88
+GCP,us-east1,1605423.56

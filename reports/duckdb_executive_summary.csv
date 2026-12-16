@@ -1,0 +1,20 @@
+Metric,Value
+Total Billing Records,1000000
+Total Cloud Cost USD,25037732.20733039
+Cloud Providers,3
+Unique Resources,9000
+Parquet Size MiB,22.62
+DuckDB Size MiB,26.26
+PyArrow Average Query Seconds,20.379348999995273
+Best Raw Data Method,DuckDB Native Table
+Best Raw Data Query Seconds,0.03140583999920636
+Best Raw Data Speedup,648.9031657968794
+Best Overall Method,DuckDB Pre-Aggregated Table
+Best Overall Query Seconds,0.004158679998363368
+Best Overall Speedup,4900.436919410843
+Native Table Build Seconds,2.5679520000121556
+Aggregate Table Build Seconds,0.15408879998722114
+Validation Tests Passed,20
+Validation Success Percentage,100.0
+One Million Record Target,PASS
+Ten Million Record ClickHouse Target,PENDING

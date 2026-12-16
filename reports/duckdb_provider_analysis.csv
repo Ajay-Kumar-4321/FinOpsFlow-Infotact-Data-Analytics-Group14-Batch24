@@ -1,0 +1,4 @@
+CloudProvider,TotalRecords,TotalCost,AverageCost,CostPercentage
+AWS,399434,10037475.14,25.13,40.09
+Azure,349970,8714024.56,24.9,34.8
+GCP,250596,6286232.51,25.09,25.11
