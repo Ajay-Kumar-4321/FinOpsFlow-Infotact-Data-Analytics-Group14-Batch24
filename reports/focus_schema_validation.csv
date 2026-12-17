@@ -1,0 +1,12 @@
+Validation_Test,Status
+Target Column Count,PASS
+Unique Column Names,PASS
+EffectiveCost Available,PASS
+BilledCost Available,PASS
+BillingCurrency Available,PASS
+ProviderName Available,PASS
+SubAccountId Available,PASS
+Category Mapping Coverage,PASS
+Valid Charge Period,PASS
+Valid Billing Period,PASS
+Charge Within Billing Period,PASS

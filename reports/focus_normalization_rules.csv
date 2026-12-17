@@ -1,0 +1,13 @@
+Rule_ID,Rule_Name,Description
+NR01,Provider Standardization,"Use AWS, Azure and GCP"
+NR02,Date Standardization,Convert timestamps to UTC
+NR03,Charge Period,Derive daily start and end timestamps
+NR04,Billing Period,Derive monthly start and end timestamps
+NR05,Currency Standardization,Convert currency codes to uppercase
+NR06,Service Classification,Map services to target categories
+NR07,Financial Precision,Preserve costs using eight decimal places
+NR08,Cost Normalization,Derive costs using synthetic billing assumptions
+NR09,Billing Account,Assign synthetic parent account per provider
+NR10,Business Metadata,Preserve environment and cost center
+NR11,Charge Classification,Assign Usage category and null ChargeClass
+NR12,Schema Enforcement,Apply target column order and data types

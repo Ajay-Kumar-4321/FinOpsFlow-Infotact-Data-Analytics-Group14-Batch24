@@ -1,0 +1,37 @@
+CloudProvider,ColumnName,DataType,MissingValues,UniqueValues,SampleValue
+AWS,lineItem/UsageStartDate,str,0,365,2025-04-13
+AWS,lineItem/UsageAccountId,str,0,3,AWS-1002
+AWS,product/ProductName,str,0,6,Amazon Redshift
+AWS,lineItem/ResourceId,str,0,10000,aws-resource-00001
+AWS,product/region,str,0,4,eu-west-1
+AWS,lineItem/UsageAmount,float64,0,9503,349.57
+AWS,resourceTags/user:Environment,str,0,3,Development
+AWS,resourceTags/user:CostCenter,str,0,4,Operations
+AWS,lineItem/CurrencyCode,str,0,1,USD
+AWS,lineItem/UnblendedRate,float64,0,6,0.5
+AWS,pricing/unit,str,0,4,Hours
+AWS,lineItem/UnblendedCost,float64,0,9834,174.785
+Azure,Date,str,0,365,2025-03-02
+Azure,SubscriptionId,str,0,3,AZ-1002
+Azure,ServiceName,str,0,6,Azure SQL Database
+Azure,ResourceId,str,0,10000,azure-resource-00001
+Azure,ResourceLocation,str,0,4,West US
+Azure,Quantity,float64,0,9500,169.83
+Azure,Environment,str,0,3,Testing
+Azure,CostCenter,str,0,4,Engineering
+Azure,BillingCurrency,str,0,1,USD
+Azure,UnitPrice,float64,0,6,0.3
+Azure,UnitOfMeasure,str,0,4,Hours
+Azure,CostInBillingCurrency,float64,0,9811,50.949
+GCP,usage_start_time,str,0,365,2025-12-10
+GCP,project.id,str,0,3,GCP-1002
+GCP,service.description,str,0,6,Cloud CDN
+GCP,resource.name,str,0,10000,gcp-resource-00001
+GCP,location.region,str,0,4,us-east1
+GCP,usage.amount,float64,0,9544,188.5
+GCP,labels.environment,str,0,3,Production
+GCP,labels.cost_center,str,0,4,Operations
+GCP,currency,str,0,1,USD
+GCP,unit_price,float64,0,6,0.09
+GCP,usage.unit,str,0,4,GB
+GCP,cost,float64,0,9887,16.965

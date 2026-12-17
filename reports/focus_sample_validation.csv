@@ -1,0 +1,20 @@
+Validation_Test,Status
+Record Count,PASS
+Column Count,PASS
+Schema Consistency,PASS
+Required Column Completeness,PASS
+Valid Providers,PASS
+Valid Currency,PASS
+Service Classification,PASS
+Valid Service Categories,PASS
+Non-Negative Effective Cost,PASS
+Non-Negative Consumption,PASS
+Valid Charge Period,PASS
+Valid Billing Period,PASS
+Charge Start Within Billing Period,PASS
+Charge End Within Billing Period,PASS
+Valid Charge Category,PASS
+Financial Reconciliation,PASS
+Billed Cost Reconciliation,PASS
+List Cost Reconciliation,PASS
+Contracted Cost Reconciliation,PASS

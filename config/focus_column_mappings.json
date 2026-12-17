@@ -1,0 +1,44 @@
+{
+    "AWS": {
+        "lineItem/UsageStartDate": "ChargePeriodStart",
+        "lineItem/UsageAccountId": "SubAccountId",
+        "product/ProductName": "ServiceName",
+        "lineItem/ResourceId": "ResourceId",
+        "product/region": "RegionId",
+        "lineItem/UsageAmount": "ConsumedQuantity",
+        "resourceTags/user:Environment": "x_Environment",
+        "resourceTags/user:CostCenter": "x_CostCenter",
+        "lineItem/CurrencyCode": "BillingCurrency",
+        "lineItem/UnblendedRate": "x_SourceUnitPrice",
+        "pricing/unit": "ConsumedUnit",
+        "lineItem/UnblendedCost": "SourceCost"
+    },
+    "Azure": {
+        "Date": "ChargePeriodStart",
+        "SubscriptionId": "SubAccountId",
+        "ServiceName": "ServiceName",
+        "ResourceId": "ResourceId",
+        "ResourceLocation": "RegionId",
+        "Quantity": "ConsumedQuantity",
+        "Environment": "x_Environment",
+        "CostCenter": "x_CostCenter",
+        "BillingCurrency": "BillingCurrency",
+        "UnitPrice": "x_SourceUnitPrice",
+        "UnitOfMeasure": "ConsumedUnit",
+        "CostInBillingCurrency": "SourceCost"
+    },
+    "GCP": {
+        "usage_start_time": "ChargePeriodStart",
+        "project.id": "SubAccountId",
+        "service.description": "ServiceName",
+        "resource.name": "ResourceId",
+        "location.region": "RegionId",
+        "usage.amount": "ConsumedQuantity",
+        "labels.environment": "x_Environment",
+        "labels.cost_center": "x_CostCenter",
+        "currency": "BillingCurrency",
+        "unit_price": "x_SourceUnitPrice",
+        "usage.unit": "ConsumedUnit",
+        "cost": "SourceCost"
+    }
+}

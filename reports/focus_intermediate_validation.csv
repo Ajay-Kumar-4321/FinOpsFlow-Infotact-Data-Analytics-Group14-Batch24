@@ -1,0 +1,11 @@
+Validation_Test,Status
+Record Count,PASS
+Column Count,PASS
+Missing Values,PASS
+Provider Count,PASS
+AWS Record Count,PASS
+Azure Record Count,PASS
+GCP Record Count,PASS
+Financial Reconciliation,PASS
+Negative Costs,PASS
+Billing Currency,PASS

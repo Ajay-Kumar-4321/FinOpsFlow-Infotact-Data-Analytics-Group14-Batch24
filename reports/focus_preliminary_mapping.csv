@@ -1,0 +1,10 @@
+Existing_Column,FOCUS_Column
+CloudProvider,ProviderName
+AccountID,BillingAccountId
+ServiceName,ServiceName
+ResourceID,ResourceId
+Region,RegionId
+UsageQuantity,ConsumedQuantity
+UsageUnit,ConsumedUnit
+Currency,BillingCurrency
+ServiceCategory,ServiceCategory

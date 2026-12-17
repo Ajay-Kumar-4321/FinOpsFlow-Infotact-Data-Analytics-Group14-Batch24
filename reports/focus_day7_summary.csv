@@ -1,0 +1,17 @@
+Metric,Value
+Specification Version,FOCUS v1.2
+Cloud Providers,3
+Raw Billing Records,30000
+Provider Column Mappings,36
+Intermediate Columns,13
+Target Schema Columns,30
+Mapped Cloud Services,18
+FOCUS Service Categories,5
+Normalization Rules,12
+Normalized Sample Records,300
+Original Sample Cost,21793.16026489
+Normalized Sample Cost,21793.16026489
+Sample Validation Tests,19
+Passed Tests,19
+Failed Tests,0
+Compliance Status,Partial - FOCUS-aligned prototype

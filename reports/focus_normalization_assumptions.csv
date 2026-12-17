@@ -1,0 +1,22 @@
+Property,Assumption
+SpecificationVersion,FOCUS v1.2
+ComplianceStatus,Partial - FOCUS-aligned prototype
+BillingPeriod,Calendar month
+ChargePeriod,One calendar day in UTC
+ChargeCategory,Usage
+ChargeClass,
+Discounts,None assumed
+Commitments,None assumed
+Taxes,None assumed
+Credits,None assumed
+BillingAccount,Synthetic parent account per provider
+Publisher,Same as provider for synthetic data
+InvoiceIssuer,Same as provider for synthetic data
+EffectiveCost,Source cost under synthetic assumptions
+BilledCost,Equal to EffectiveCost
+ListCost,Equal to EffectiveCost
+ContractedCost,Equal to EffectiveCost
+PricingQuantity,Equal to ConsumedQuantity
+PricingUnit,Equal to ConsumedUnit
+ListUnitPrice,Equal to source unit price
+ContractedUnitPrice,Equal to source unit price

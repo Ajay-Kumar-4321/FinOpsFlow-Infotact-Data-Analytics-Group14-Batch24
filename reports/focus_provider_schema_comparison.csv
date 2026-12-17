@@ -1,0 +1,13 @@
+AWS,Azure,GCP
+lineItem/UsageStartDate,Date,usage_start_time
+lineItem/UsageAccountId,SubscriptionId,project.id
+product/ProductName,ServiceName,service.description
+lineItem/ResourceId,ResourceId,resource.name
+product/region,ResourceLocation,location.region
+lineItem/UsageAmount,Quantity,usage.amount
+resourceTags/user:Environment,Environment,labels.environment
+resourceTags/user:CostCenter,CostCenter,labels.cost_center
+lineItem/CurrencyCode,BillingCurrency,currency
+lineItem/UnblendedRate,UnitPrice,unit_price
+pricing/unit,UnitOfMeasure,usage.unit
+lineItem/UnblendedCost,CostInBillingCurrency,cost

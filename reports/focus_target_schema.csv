@@ -1,0 +1,31 @@
+ColumnName,DataType,MappingMethod
+ProviderName,String,Mapped
+PublisherName,String,Synthetic assumption
+InvoiceIssuerName,String,Synthetic assumption
+BillingAccountId,String,Synthetic assumption
+BillingAccountName,String,Synthetic assumption
+SubAccountId,String,Mapped
+BillingCurrency,String,Mapped
+BillingPeriodStart,DateTime,Derived
+BillingPeriodEnd,DateTime,Derived
+ChargePeriodStart,DateTime,Mapped
+ChargePeriodEnd,DateTime,Derived
+ChargeCategory,String,Synthetic assumption
+ChargeClass,String,Null
+ServiceName,String,Mapped
+ServiceCategory,String,Transformed
+ResourceId,String,Mapped
+RegionId,String,Mapped
+ConsumedQuantity,"Decimal(18,2)",Mapped
+ConsumedUnit,String,Mapped
+PricingQuantity,"Decimal(18,2)",Synthetic assumption
+PricingUnit,String,Synthetic assumption
+BilledCost,"Decimal(18,8)",Synthetic assumption
+EffectiveCost,"Decimal(18,8)",Synthetic assumption
+ListCost,"Decimal(18,8)",Synthetic assumption
+ContractedCost,"Decimal(18,8)",Synthetic assumption
+ListUnitPrice,"Decimal(18,8)",Synthetic assumption
+ContractedUnitPrice,"Decimal(18,8)",Synthetic assumption
+x_SourceUnitPrice,"Decimal(18,8)",Mapped
+x_Environment,String,Mapped
+x_CostCenter,String,Mapped

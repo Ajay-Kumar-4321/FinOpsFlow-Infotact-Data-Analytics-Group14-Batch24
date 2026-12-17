@@ -1,0 +1,4 @@
+Provider,Raw_Columns,Mapped_Columns,Missing_Mappings,Invalid_Mappings,Unique_Targets,Status
+AWS,12,12,0,0,True,PASS
+Azure,12,12,0,0,True,PASS
+GCP,12,12,0,0,True,PASS

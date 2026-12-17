@@ -1,0 +1,157 @@
+{
+    "SpecificationVersion": "FOCUS v1.2",
+    "ComplianceStatus": "FOCUS-aligned prototype",
+    "TotalColumns": 30,
+    "Columns": [
+        {
+            "ColumnName": "ProviderName",
+            "DataType": "String",
+            "MappingMethod": "Mapped"
+        },
+        {
+            "ColumnName": "PublisherName",
+            "DataType": "String",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "InvoiceIssuerName",
+            "DataType": "String",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "BillingAccountId",
+            "DataType": "String",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "BillingAccountName",
+            "DataType": "String",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "SubAccountId",
+            "DataType": "String",
+            "MappingMethod": "Mapped"
+        },
+        {
+            "ColumnName": "BillingCurrency",
+            "DataType": "String",
+            "MappingMethod": "Mapped"
+        },
+        {
+            "ColumnName": "BillingPeriodStart",
+            "DataType": "DateTime",
+            "MappingMethod": "Derived"
+        },
+        {
+            "ColumnName": "BillingPeriodEnd",
+            "DataType": "DateTime",
+            "MappingMethod": "Derived"
+        },
+        {
+            "ColumnName": "ChargePeriodStart",
+            "DataType": "DateTime",
+            "MappingMethod": "Mapped"
+        },
+        {
+            "ColumnName": "ChargePeriodEnd",
+            "DataType": "DateTime",
+            "MappingMethod": "Derived"
+        },
+        {
+            "ColumnName": "ChargeCategory",
+            "DataType": "String",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "ChargeClass",
+            "DataType": "String",
+            "MappingMethod": "Null"
+        },
+        {
+            "ColumnName": "ServiceName",
+            "DataType": "String",
+            "MappingMethod": "Mapped"
+        },
+        {
+            "ColumnName": "ServiceCategory",
+            "DataType": "String",
+            "MappingMethod": "Transformed"
+        },
+        {
+            "ColumnName": "ResourceId",
+            "DataType": "String",
+            "MappingMethod": "Mapped"
+        },
+        {
+            "ColumnName": "RegionId",
+            "DataType": "String",
+            "MappingMethod": "Mapped"
+        },
+        {
+            "ColumnName": "ConsumedQuantity",
+            "DataType": "Decimal(18,2)",
+            "MappingMethod": "Mapped"
+        },
+        {
+            "ColumnName": "ConsumedUnit",
+            "DataType": "String",
+            "MappingMethod": "Mapped"
+        },
+        {
+            "ColumnName": "PricingQuantity",
+            "DataType": "Decimal(18,2)",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "PricingUnit",
+            "DataType": "String",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "BilledCost",
+            "DataType": "Decimal(18,8)",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "EffectiveCost",
+            "DataType": "Decimal(18,8)",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "ListCost",
+            "DataType": "Decimal(18,8)",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "ContractedCost",
+            "DataType": "Decimal(18,8)",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "ListUnitPrice",
+            "DataType": "Decimal(18,8)",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "ContractedUnitPrice",
+            "DataType": "Decimal(18,8)",
+            "MappingMethod": "Synthetic assumption"
+        },
+        {
+            "ColumnName": "x_SourceUnitPrice",
+            "DataType": "Decimal(18,8)",
+            "MappingMethod": "Mapped"
+        },
+        {
+            "ColumnName": "x_Environment",
+            "DataType": "String",
+            "MappingMethod": "Mapped"
+        },
+        {
+            "ColumnName": "x_CostCenter",
+            "DataType": "String",
+            "MappingMethod": "Mapped"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "Amazon EC2": "Compute",
+    "Amazon S3": "Storage",
+    "Amazon RDS": "Databases",
+    "AWS Lambda": "Compute",
+    "Amazon Redshift": "Analytics",
+    "Amazon CloudFront": "Networking",
+    "Virtual Machines": "Compute",
+    "Blob Storage": "Storage",
+    "Azure SQL Database": "Databases",
+    "Azure Functions": "Compute",
+    "Azure Synapse Analytics": "Analytics",
+    "Azure CDN": "Networking",
+    "Compute Engine": "Compute",
+    "Cloud Storage": "Storage",
+    "Cloud SQL": "Databases",
+    "Cloud Functions": "Compute",
+    "BigQuery": "Analytics",
+    "Cloud CDN": "Networking"
+}
