@@ -1,0 +1,16 @@
+Metric,Value
+Records,10000
+Columns,30
+Row Groups,2
+Compression,Snappy
+CSV Size MiB,3.3426780700683594
+Parquet Size MiB,0.5934791564941406
+Storage Reduction Percent,82.24539892703446
+Compression Ratio,5.63234282702456
+Parquet Read Time,1.3470428999862634
+Parquet Write Time,0.20050330000231043
+Effective Cost,798648.24409656
+Cost Difference,0E-8
+Validation Tests,16
+Passed Tests,16
+Failed Tests,0

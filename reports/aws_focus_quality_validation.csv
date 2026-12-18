@@ -1,0 +1,47 @@
+Validation_Test,Status
+Record Count,PASS
+Column Count,PASS
+Column Order,PASS
+Unique Column Names,PASS
+Required Column Completeness,PASS
+Duplicate Record Check,PASS
+Provider Identification,PASS
+Valid Billing Currency,PASS
+Service Count,PASS
+Service Category Count,PASS
+Service Mapping Coverage,PASS
+Valid Service Classification,PASS
+Billing Account Identification,PASS
+Publisher Identification,PASS
+Invoice Issuer Identification,PASS
+Valid Charge Category,PASS
+Intentional ChargeClass Nulls,PASS
+Non-Negative Consumption,PASS
+Non-Negative Pricing Quantity,PASS
+Non-Negative Effective Cost,PASS
+Non-Negative Billed Cost,PASS
+Non-Negative Unit Price,PASS
+Pricing Quantity Consistency,PASS
+Pricing Unit Consistency,PASS
+Unit Price Consistency,PASS
+Effective Cost Reconciliation,PASS
+Billed Cost Consistency,PASS
+List Cost Consistency,PASS
+Contracted Cost Consistency,PASS
+PyArrow Schema Compatibility,PASS
+PyArrow Record Count,PASS
+Valid Charge Period,PASS
+Valid Billing Period,PASS
+Charge Start Within Billing Period,PASS
+Charge End Within Billing Period,PASS
+Daily Charge Duration,PASS
+Billing Period Starts on First Day,PASS
+Billing Period Ends Next Month,PASS
+Valid Charge Year,PASS
+SubAccountId Preservation,PASS
+ServiceName Preservation,PASS
+ResourceId Preservation,PASS
+RegionId Preservation,PASS
+x_Environment Preservation,PASS
+x_CostCenter Preservation,PASS
+ConsumedUnit Preservation,PASS

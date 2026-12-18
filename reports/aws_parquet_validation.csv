@@ -1,0 +1,17 @@
+Validation_Test,Status
+Parquet File Exists,PASS
+CSV File Exists,PASS
+Record Count,PASS
+Column Count,PASS
+Schema Consistency,PASS
+Column Order,PASS
+Financial Reconciliation,PASS
+Billed Cost Preservation,PASS
+Required Column Completeness,PASS
+Intentional ChargeClass Nulls,PASS
+Provider Preservation,PASS
+Currency Preservation,PASS
+Duplicate Record Check,PASS
+Round-Trip Data Integrity,PASS
+Row Group Count,PASS
+Compression Configuration,PASS

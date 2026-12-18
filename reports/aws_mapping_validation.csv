@@ -1,0 +1,14 @@
+Validation_Test,Status
+Record Count,PASS
+Column Count,PASS
+Column Order,PASS
+Unique Column Names,PASS
+Missing Values,PASS
+Duplicate Records,PASS
+Provider Identification,PASS
+Service Count,PASS
+Service Mapping Coverage,PASS
+Currency Preservation,PASS
+Financial Reconciliation,PASS
+Resource ID Preservation,PASS
+Source Column Value Preservation,PASS

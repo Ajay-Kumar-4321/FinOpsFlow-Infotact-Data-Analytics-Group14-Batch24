@@ -1,0 +1,7 @@
+ServiceName,ServiceCategory,RecordCount,EffectiveCost
+Amazon Redshift,Analytics,1652,406525.60500000
+Amazon RDS,Databases,1666,204248.31500000
+Amazon EC2,Compute,1647,98067.59760000
+Amazon CloudFront,Networking,1672,70809.01370000
+Amazon S3,Storage,1669,18997.54253000
+AWS Lambda,Compute,1694,0.17026656

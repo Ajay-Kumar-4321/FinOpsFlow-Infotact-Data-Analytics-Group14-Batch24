@@ -1,0 +1,13 @@
+AWS_Source_Column,FOCUS_Target_Column
+lineItem/UsageStartDate,ChargePeriodStart
+lineItem/UsageAccountId,SubAccountId
+product/ProductName,ServiceName
+lineItem/ResourceId,ResourceId
+product/region,RegionId
+lineItem/UsageAmount,ConsumedQuantity
+resourceTags/user:Environment,x_Environment
+resourceTags/user:CostCenter,x_CostCenter
+lineItem/CurrencyCode,BillingCurrency
+lineItem/UnblendedRate,x_SourceUnitPrice
+pricing/unit,ConsumedUnit
+lineItem/UnblendedCost,SourceCost

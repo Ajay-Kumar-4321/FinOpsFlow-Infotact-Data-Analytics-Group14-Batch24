@@ -1,0 +1,7 @@
+Stage,Total_Tests,Passed_Tests,Failed_Tests,Success_Rate
+Raw Data Validation,14,14,0,100.0
+Column Mapping Validation,13,13,0,100.0
+Data Quality Validation,46,46,0,100.0
+Financial Reconciliation,8,8,0,100.0
+Parquet Validation,16,16,0,100.0
+DuckDB Validation,15,15,0,100.0

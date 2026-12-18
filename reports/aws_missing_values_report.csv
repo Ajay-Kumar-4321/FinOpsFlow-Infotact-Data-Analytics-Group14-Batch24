@@ -1,0 +1,31 @@
+ColumnName,MissingValues,DataType
+ProviderName,0,str
+PublisherName,0,str
+InvoiceIssuerName,0,str
+BillingAccountId,0,str
+BillingAccountName,0,str
+SubAccountId,0,str
+BillingCurrency,0,str
+BillingPeriodStart,0,"datetime64[us, UTC]"
+BillingPeriodEnd,0,"datetime64[us, UTC]"
+ChargePeriodStart,0,"datetime64[us, UTC]"
+ChargePeriodEnd,0,"datetime64[us, UTC]"
+ChargeCategory,0,str
+ChargeClass,10000,object
+ServiceName,0,str
+ServiceCategory,0,str
+ResourceId,0,str
+RegionId,0,str
+ConsumedQuantity,0,object
+ConsumedUnit,0,str
+PricingQuantity,0,object
+PricingUnit,0,str
+BilledCost,0,object
+EffectiveCost,0,object
+ListCost,0,object
+ContractedCost,0,object
+ListUnitPrice,0,object
+ContractedUnitPrice,0,object
+x_SourceUnitPrice,0,object
+x_Environment,0,str
+x_CostCenter,0,str

@@ -1,0 +1,8 @@
+Validation_Test,Status
+SubAccountId Preservation,PASS
+ServiceName Preservation,PASS
+ResourceId Preservation,PASS
+RegionId Preservation,PASS
+x_Environment Preservation,PASS
+x_CostCenter Preservation,PASS
+ConsumedUnit Preservation,PASS

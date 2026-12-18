@@ -1,0 +1,7 @@
+ServiceName,ServiceCategory
+Amazon Redshift,Analytics
+Amazon EC2,Compute
+Amazon RDS,Databases
+Amazon CloudFront,Networking
+AWS Lambda,Compute
+Amazon S3,Storage

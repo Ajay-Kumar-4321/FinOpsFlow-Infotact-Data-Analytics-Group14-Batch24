@@ -1,0 +1,27 @@
+Metric,Value
+Project,FinOpsFlow
+Day,8
+Task,AWS FOCUS Normalization
+Cloud Provider,AWS
+FOCUS Version Target,1.2
+Compliance Status,FOCUS-aligned prototype
+Raw Records,10000
+Raw Columns,12
+Normalized Records,10000
+Normalized Columns,30
+Unique Services,6
+Service Categories,5
+Original Cost USD,798648.24409656
+Effective Cost USD,798648.24409656
+Financial Difference,0E-8
+Pricing Mismatches,0
+Pricing Arithmetic Status,PASS
+CSV Size MiB,3.3426780700683594
+Parquet Size MiB,0.5934791564941406
+Storage Reduction Percent,82.24539892703446
+Fastest Query Method,Pre-Aggregated Table
+Fastest Query Time Seconds,0.0028375799884088337
+Total Validation Tests,112
+Passed Tests,112
+Failed Tests,0
+Validation Success Rate,100.0

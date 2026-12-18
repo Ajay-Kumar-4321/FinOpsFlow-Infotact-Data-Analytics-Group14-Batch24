@@ -1,0 +1,15 @@
+Validation_Test,Status
+Record Count,PASS
+Column Count,PASS
+Missing Values,PASS
+Duplicate Records,PASS
+Column Mapping Coverage,PASS
+Unique Mapping Targets,PASS
+Service Count,PASS
+Service Mapping Coverage,PASS
+Valid Currency,PASS
+Non-Negative Cost,PASS
+Non-Negative Usage,PASS
+Valid Billing Year,PASS
+Target Schema Available,PASS
+Historical Cost Reconciliation,PASS

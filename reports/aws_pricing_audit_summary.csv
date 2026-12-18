@@ -1,0 +1,10 @@
+Metric,Value
+Total Records,10000
+Exact Pricing Matches,10000
+Pricing Mismatches,0
+Net Cost Difference,0E-8
+Total Absolute Difference,0E-8
+Maximum Record Difference,0E-8
+Source Arithmetic Mismatches,0
+Normalization Arithmetic Changes,0
+Pricing Arithmetic Status,PASS

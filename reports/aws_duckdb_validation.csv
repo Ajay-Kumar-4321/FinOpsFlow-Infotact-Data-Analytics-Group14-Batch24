@@ -1,0 +1,16 @@
+Validation_Test,Status
+Database Available,PASS
+View Record Count,PASS
+Native Table Record Count,PASS
+View Financial Reconciliation,PASS
+Native Table Financial Reconciliation,PASS
+Monthly Coverage,PASS
+Service Coverage,PASS
+Category Coverage,PASS
+Cost Center Coverage,PASS
+Environment Coverage,PASS
+Daily Aggregation Reconciliation,PASS
+Daily Aggregation Record Preservation,PASS
+Benchmark Query Reconciliation,PASS
+Benchmark Iteration Count,PASS
+Monthly Query Financial Reconciliation,PASS

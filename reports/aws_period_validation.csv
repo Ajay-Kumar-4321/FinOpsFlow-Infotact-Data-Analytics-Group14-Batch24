@@ -1,0 +1,9 @@
+Validation_Test,Status
+Valid Charge Period,PASS
+Valid Billing Period,PASS
+Charge Start Within Billing Period,PASS
+Charge End Within Billing Period,PASS
+Daily Charge Duration,PASS
+Billing Period Starts on First Day,PASS
+Billing Period Ends Next Month,PASS
+Valid Charge Year,PASS
