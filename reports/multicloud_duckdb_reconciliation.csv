@@ -1,0 +1,7 @@
+Object,SourceRecords,EffectiveCost,Difference,Status
+vw_unified_focus_billing,30000,2194092.15514120,0E-8,PASS
+fact_unified_focus_billing,30000,2194092.15514120,0E-8,PASS
+agg_focus_daily_cost,30000,2194092.15514120,0E-8,PASS
+agg_focus_monthly_cost,30000,2194092.15514120,0E-8,PASS
+agg_focus_service_cost,30000,2194092.15514120,0E-8,PASS
+vw_focus_cost_center,30000,2194092.15514120,0E-8,PASS

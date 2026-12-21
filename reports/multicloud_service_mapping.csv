@@ -1,0 +1,19 @@
+Provider,ServiceName,ServiceCategory
+AWS,AWS Lambda,Compute
+AWS,Amazon CloudFront,Networking
+AWS,Amazon EC2,Compute
+AWS,Amazon RDS,Databases
+AWS,Amazon Redshift,Analytics
+AWS,Amazon S3,Storage
+Azure,Azure CDN,Networking
+Azure,Azure Functions,Compute
+Azure,Azure SQL Database,Databases
+Azure,Azure Synapse Analytics,Analytics
+Azure,Blob Storage,Storage
+Azure,Virtual Machines,Compute
+GCP,BigQuery,Analytics
+GCP,Cloud CDN,Networking
+GCP,Cloud Functions,Compute
+GCP,Cloud SQL,Databases
+GCP,Cloud Storage,Storage
+GCP,Compute Engine,Compute

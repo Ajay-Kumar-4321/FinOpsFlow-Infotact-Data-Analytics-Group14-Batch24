@@ -1,0 +1,18 @@
+Validation_Test,Status
+Record Count,PASS
+Column Count,PASS
+Column Order,PASS
+Provider Name,PASS
+Billing Currency,PASS
+Required Values,PASS
+Duplicate Records,PASS
+Service Count,PASS
+Service Category Count,PASS
+Non-Negative Costs,PASS
+Non-Negative Usage,PASS
+Valid Charge Period,PASS
+Valid Billing Period,PASS
+Financial Reconciliation,PASS
+Target Schema Compatibility,PASS
+AWS Schema Compatibility,PASS
+Azure Schema Compatibility,PASS

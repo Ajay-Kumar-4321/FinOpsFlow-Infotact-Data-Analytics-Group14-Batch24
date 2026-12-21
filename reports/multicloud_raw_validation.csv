@@ -1,0 +1,43 @@
+Provider,Validation_Test,Status
+AWS,Record Count,PASS
+AWS,Column Count,PASS
+AWS,Missing Values,PASS
+AWS,Duplicate Records,PASS
+AWS,Column Mapping Coverage,PASS
+AWS,Unique Mapping Targets,PASS
+AWS,Service Count,PASS
+AWS,Service Mapping Coverage,PASS
+AWS,Valid Currency,PASS
+AWS,Non-Negative Costs,PASS
+AWS,Non-Negative Usage,PASS
+AWS,Non-Negative Unit Prices,PASS
+AWS,Valid Billing Year,PASS
+AWS,Positive Total Cost,PASS
+Azure,Record Count,PASS
+Azure,Column Count,PASS
+Azure,Missing Values,PASS
+Azure,Duplicate Records,PASS
+Azure,Column Mapping Coverage,PASS
+Azure,Unique Mapping Targets,PASS
+Azure,Service Count,PASS
+Azure,Service Mapping Coverage,PASS
+Azure,Valid Currency,PASS
+Azure,Non-Negative Costs,PASS
+Azure,Non-Negative Usage,PASS
+Azure,Non-Negative Unit Prices,PASS
+Azure,Valid Billing Year,PASS
+Azure,Positive Total Cost,PASS
+GCP,Record Count,PASS
+GCP,Column Count,PASS
+GCP,Missing Values,PASS
+GCP,Duplicate Records,PASS
+GCP,Column Mapping Coverage,PASS
+GCP,Unique Mapping Targets,PASS
+GCP,Service Count,PASS
+GCP,Service Mapping Coverage,PASS
+GCP,Valid Currency,PASS
+GCP,Non-Negative Costs,PASS
+GCP,Non-Negative Usage,PASS
+GCP,Non-Negative Unit Prices,PASS
+GCP,Valid Billing Year,PASS
+GCP,Positive Total Cost,PASS

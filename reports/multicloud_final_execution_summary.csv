@@ -1,0 +1,28 @@
+Metric,Value
+Project,FinOpsFlow
+Module,Multi-Cloud FOCUS Normalization
+ExecutionDate,2026-12-21
+CloudProviders,3
+TotalRecords,30000
+SchemaColumns,30
+UniqueServices,18
+ServiceCategories,5
+CostCenters,4
+BillingCurrency,USD
+TotalEffectiveCost,2194092.15514120
+FinancialDifference,0E-8
+AzureNormalizationSeconds,0.5473097999347374
+GCPNormalizationSeconds,0.5096623999997973
+IntegrationSeconds,0.021353999967686832
+CSVSize_MiB,10.16075325012207
+ParquetSize_MiB,1.7529325485229492
+StorageReductionPercent,82.74800592660894
+FastestQueryMethod,Pre-Aggregated Table
+FastestQuerySeconds,0.002543049992527813
+FastestQuerySpeedup,10.78391304727384
+PricingArithmeticMismatches,0
+TotalValidationTests,264
+PassedValidationTests,264
+FailedValidationTests,0
+ValidationSuccessRate,100.0
+FOCUSCompliance,Partial - FOCUS-aligned prototype

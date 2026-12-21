@@ -1,0 +1,4 @@
+ProviderName,RecordCount,TotalEffectiveCost,CostPercentage,SchemaColumns,FinancialDifference,ValidationStatus
+Azure,10000,961199.44243131,43.81,30,0E-8,PASS
+AWS,10000,798648.24409656,36.4,30,0E-8,PASS
+GCP,10000,434244.46861333,19.79,30,0E-8,PASS

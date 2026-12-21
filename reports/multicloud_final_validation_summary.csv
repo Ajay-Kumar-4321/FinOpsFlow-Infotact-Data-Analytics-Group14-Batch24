@@ -1,0 +1,10 @@
+Stage,Total_Tests,Passed_Tests,Failed_Tests,Success_Rate,Status
+Raw Data Validation,42,42,0,100.0,PASS
+Reusable Normalizer,3,3,0,100.0,PASS
+Azure Normalization,16,16,0,100.0,PASS
+GCP Normalization,17,17,0,100.0,PASS
+Data Quality Validation,123,123,0,100.0,PASS
+Financial Reconciliation,12,12,0,100.0,PASS
+Unified Dataset Integration,20,20,0,100.0,PASS
+Parquet Export,16,16,0,100.0,PASS
+DuckDB Integration,15,15,0,100.0,PASS

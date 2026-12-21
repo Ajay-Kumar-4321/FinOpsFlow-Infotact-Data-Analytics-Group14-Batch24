@@ -1,0 +1,7 @@
+ServiceName,ServiceCategory,RecordCount,TotalEffectiveCost
+Cloud SQL,Databases,1653,229497.96800000
+Compute Engine,Compute,1645,107132.47090000
+Cloud CDN,Networking,1679,75571.35120000
+Cloud Storage,Storage,1700,16654.63040000
+BigQuery,Analytics,1709,5387.72462500
+Cloud Functions,Compute,1614,0.32348833

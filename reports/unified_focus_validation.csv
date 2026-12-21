@@ -1,0 +1,21 @@
+Validation_Test,Status
+Total Record Count,PASS
+Total Column Count,PASS
+Column Order,PASS
+Provider Count,PASS
+Provider Record Distribution,PASS
+Required Values,PASS
+Duplicate Records,PASS
+Currency Consistency,PASS
+Service Count,PASS
+Service Category Count,PASS
+Cost Center Count,PASS
+Non-Negative Effective Cost,PASS
+Financial Reconciliation,PASS
+Arrow Schema Compatibility,PASS
+Arrow Data Consistency,PASS
+Provider Cost Reconciliation,PASS
+Category Cost Reconciliation,PASS
+Monthly Cost Reconciliation,PASS
+Cost Center Reconciliation,PASS
+Billing Date Coverage,PASS

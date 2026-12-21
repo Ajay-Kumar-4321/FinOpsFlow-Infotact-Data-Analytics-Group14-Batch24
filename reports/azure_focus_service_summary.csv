@@ -1,0 +1,7 @@
+ServiceName,ServiceCategory,RecordCount,TotalEffectiveCost
+Azure Synapse Analytics,Analytics,1686,504663.61200000
+Azure SQL Database,Databases,1642,245666.89800000
+Virtual Machines,Compute,1684,123562.34250000
+Azure CDN,Networking,1608,64907.04160000
+Blob Storage,Storage,1733,22399.38300000
+Azure Functions,Compute,1647,0.16533131

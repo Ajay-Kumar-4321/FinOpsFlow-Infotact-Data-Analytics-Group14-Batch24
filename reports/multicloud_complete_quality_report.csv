@@ -1,0 +1,124 @@
+Provider,Validation_Test,Status
+AWS,Record Count,PASS
+AWS,Column Count,PASS
+AWS,Column Order,PASS
+AWS,Arrow Schema Compatibility,PASS
+AWS,Provider Consistency,PASS
+AWS,Currency Consistency,PASS
+AWS,Required Values,PASS
+AWS,Duplicate Records,PASS
+AWS,Service Count,PASS
+AWS,Service Category Count,PASS
+AWS,Service Classification,PASS
+AWS,Non-Negative Effective Cost,PASS
+AWS,Non-Negative Billed Cost,PASS
+AWS,Non-Negative Usage,PASS
+AWS,Non-Negative Unit Price,PASS
+AWS,Valid Charge Period,PASS
+AWS,Valid Billing Period,PASS
+AWS,Charge Period Duration,PASS
+AWS,Charge Within Billing Period,PASS
+AWS,Billing Period Start,PASS
+AWS,Valid Billing Year,PASS
+AWS,Charge Category,PASS
+AWS,Charge Class,PASS
+AWS,Billing Account,PASS
+AWS,Publisher Consistency,PASS
+AWS,Invoice Issuer Consistency,PASS
+AWS,Pricing Quantity Consistency,PASS
+AWS,Pricing Unit Consistency,PASS
+AWS,List Unit Price Consistency,PASS
+AWS,Contracted Unit Price Consistency,PASS
+AWS,Billed Cost Consistency,PASS
+AWS,List Cost Consistency,PASS
+AWS,Contracted Cost Consistency,PASS
+AWS,Financial Reconciliation,PASS
+Azure,Record Count,PASS
+Azure,Column Count,PASS
+Azure,Column Order,PASS
+Azure,Arrow Schema Compatibility,PASS
+Azure,Provider Consistency,PASS
+Azure,Currency Consistency,PASS
+Azure,Required Values,PASS
+Azure,Duplicate Records,PASS
+Azure,Service Count,PASS
+Azure,Service Category Count,PASS
+Azure,Service Classification,PASS
+Azure,Non-Negative Effective Cost,PASS
+Azure,Non-Negative Billed Cost,PASS
+Azure,Non-Negative Usage,PASS
+Azure,Non-Negative Unit Price,PASS
+Azure,Valid Charge Period,PASS
+Azure,Valid Billing Period,PASS
+Azure,Charge Period Duration,PASS
+Azure,Charge Within Billing Period,PASS
+Azure,Billing Period Start,PASS
+Azure,Valid Billing Year,PASS
+Azure,Charge Category,PASS
+Azure,Charge Class,PASS
+Azure,Billing Account,PASS
+Azure,Publisher Consistency,PASS
+Azure,Invoice Issuer Consistency,PASS
+Azure,Pricing Quantity Consistency,PASS
+Azure,Pricing Unit Consistency,PASS
+Azure,List Unit Price Consistency,PASS
+Azure,Contracted Unit Price Consistency,PASS
+Azure,Billed Cost Consistency,PASS
+Azure,List Cost Consistency,PASS
+Azure,Contracted Cost Consistency,PASS
+Azure,Financial Reconciliation,PASS
+GCP,Record Count,PASS
+GCP,Column Count,PASS
+GCP,Column Order,PASS
+GCP,Arrow Schema Compatibility,PASS
+GCP,Provider Consistency,PASS
+GCP,Currency Consistency,PASS
+GCP,Required Values,PASS
+GCP,Duplicate Records,PASS
+GCP,Service Count,PASS
+GCP,Service Category Count,PASS
+GCP,Service Classification,PASS
+GCP,Non-Negative Effective Cost,PASS
+GCP,Non-Negative Billed Cost,PASS
+GCP,Non-Negative Usage,PASS
+GCP,Non-Negative Unit Price,PASS
+GCP,Valid Charge Period,PASS
+GCP,Valid Billing Period,PASS
+GCP,Charge Period Duration,PASS
+GCP,Charge Within Billing Period,PASS
+GCP,Billing Period Start,PASS
+GCP,Valid Billing Year,PASS
+GCP,Charge Category,PASS
+GCP,Charge Class,PASS
+GCP,Billing Account,PASS
+GCP,Publisher Consistency,PASS
+GCP,Invoice Issuer Consistency,PASS
+GCP,Pricing Quantity Consistency,PASS
+GCP,Pricing Unit Consistency,PASS
+GCP,List Unit Price Consistency,PASS
+GCP,Contracted Unit Price Consistency,PASS
+GCP,Billed Cost Consistency,PASS
+GCP,List Cost Consistency,PASS
+GCP,Contracted Cost Consistency,PASS
+GCP,Financial Reconciliation,PASS
+AWS,Metadata Preservation: SubAccountId,PASS
+AWS,Metadata Preservation: ServiceName,PASS
+AWS,Metadata Preservation: ResourceId,PASS
+AWS,Metadata Preservation: RegionId,PASS
+AWS,Metadata Preservation: ConsumedUnit,PASS
+AWS,Metadata Preservation: x_Environment,PASS
+AWS,Metadata Preservation: x_CostCenter,PASS
+Azure,Metadata Preservation: SubAccountId,PASS
+Azure,Metadata Preservation: ServiceName,PASS
+Azure,Metadata Preservation: ResourceId,PASS
+Azure,Metadata Preservation: RegionId,PASS
+Azure,Metadata Preservation: ConsumedUnit,PASS
+Azure,Metadata Preservation: x_Environment,PASS
+Azure,Metadata Preservation: x_CostCenter,PASS
+GCP,Metadata Preservation: SubAccountId,PASS
+GCP,Metadata Preservation: ServiceName,PASS
+GCP,Metadata Preservation: ResourceId,PASS
+GCP,Metadata Preservation: RegionId,PASS
+GCP,Metadata Preservation: ConsumedUnit,PASS
+GCP,Metadata Preservation: x_Environment,PASS
+GCP,Metadata Preservation: x_CostCenter,PASS

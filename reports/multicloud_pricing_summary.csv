@@ -1,0 +1,4 @@
+Provider,TotalRecords,ExactMatches,PricingMismatches,NetDifference,AbsoluteDifference,MaximumDifference,SourceArithmeticMismatches,NormalizationArithmeticMismatches,Status
+AWS,10000,10000,0,0E-8,0E-8,0E-8,0,0,PASS
+Azure,10000,10000,0,0E-8,0E-8,0E-8,0,0,PASS
+GCP,10000,10000,0,0E-8,0E-8,0E-8,0,0,PASS

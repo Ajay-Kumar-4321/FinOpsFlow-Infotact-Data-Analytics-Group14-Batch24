@@ -1,0 +1,17 @@
+Validation_Test,Status
+AWS File Exists,PASS
+Azure File Exists,PASS
+GCP File Exists,PASS
+Unified File Exists,PASS
+CSV File Exists,PASS
+AWS Record Count,PASS
+Azure Record Count,PASS
+GCP Record Count,PASS
+Unified Record Count,PASS
+Unified Column Count,PASS
+Schema Compatibility,PASS
+Exact Data Preservation,PASS
+Financial Reconciliation,PASS
+Compression Validation,PASS
+Unified Row Groups,PASS
+Storage Efficiency,PASS
