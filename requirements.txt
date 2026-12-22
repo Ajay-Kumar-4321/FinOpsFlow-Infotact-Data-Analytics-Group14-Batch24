@@ -6,3 +6,5 @@ pyarrow
 ipykernel
 notebook
 duckdb
+dbt-core==1.12.8
+dbt-duckdb==1.12.0

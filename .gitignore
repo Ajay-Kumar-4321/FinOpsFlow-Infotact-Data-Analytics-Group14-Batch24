@@ -32,3 +32,20 @@ Thumbs.db
 # Large-scale generated datasets
 datasets/large_scale/*
 !datasets/large_scale/.gitkeep
+
+
+# dbt generated files
+finopsflow_dbt/target/
+finopsflow_dbt/logs/
+finopsflow_dbt/dbt_packages/
+finopsflow_dbt/profiles.yml
+.user.yml
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local DuckDB databases
+*.duckdb
+*.duckdb.wal

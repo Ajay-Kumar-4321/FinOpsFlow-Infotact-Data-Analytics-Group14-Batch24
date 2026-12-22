@@ -1,0 +1,154 @@
+version: 2
+
+models:
+
+  - name: stg_cloud_billing
+    description: Staging view for normalized cloud billing.
+
+    columns:
+
+      - name: ProviderName
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['AWS', 'Azure', 'GCP']
+
+      - name: BillingDate
+        data_tests:
+          - not_null
+
+      - name: SubAccountId
+        data_tests:
+          - not_null
+
+      - name: ServiceCategory
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - Compute
+                  - Storage
+                  - Databases
+                  - Analytics
+                  - Networking
+
+      - name: EffectiveCost
+        data_tests:
+          - not_null
+
+      - name: BillingCurrency
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['USD']
+
+
+  - name: int_daily_cloud_cost
+    description: Intermediate daily cloud cost aggregation.
+
+    columns:
+
+      - name: BillingDate
+        data_tests:
+          - not_null
+
+      - name: ProviderName
+        data_tests:
+          - not_null
+
+      - name: RecordCount
+        data_tests:
+          - not_null
+
+      - name: TotalEffectiveCost
+        data_tests:
+          - not_null
+
+
+  - name: mart_daily_cloud_cost
+    description: Daily cloud expenditure analytical table.
+
+    columns:
+
+      - name: BillingDate
+        data_tests:
+          - not_null
+
+      - name: ProviderName
+        data_tests:
+          - not_null
+
+      - name: SubAccountId
+        data_tests:
+          - not_null
+
+      - name: ServiceCategory
+        data_tests:
+          - not_null
+
+      - name: TotalEffectiveCost
+        data_tests:
+          - not_null
+
+      - name: RecordCount
+        data_tests:
+          - not_null
+
+
+  - name: mart_account_cloud_cost
+    description: Account-level cloud expenditure analysis.
+
+    columns:
+
+      - name: ProviderName
+        data_tests:
+          - not_null
+
+      - name: BillingAccountId
+        data_tests:
+          - not_null
+
+      - name: SubAccountId
+        data_tests:
+          - not_null
+
+      - name: TotalEffectiveCost
+        data_tests:
+          - not_null
+
+      - name: OverallCostRank
+        data_tests:
+          - not_null
+
+      - name: ProviderCostRank
+        data_tests:
+          - not_null
+
+
+  - name: mart_service_category_cost
+    description: Service category-level expenditure analysis.
+
+    columns:
+
+      - name: ProviderName
+        data_tests:
+          - not_null
+
+      - name: ServiceCategory
+        data_tests:
+          - not_null
+
+      - name: TotalEffectiveCost
+        data_tests:
+          - not_null
+
+      - name: ProviderCostPercentage
+        data_tests:
+          - not_null
+
+      - name: ProviderCategoryRank
+        data_tests:
+          - not_null

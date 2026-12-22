@@ -1,0 +1,7 @@
+Layer,TableName,PhysicalRows,BillingRecords,TotalEffectiveCost,RecordDifference,CostDifference,Status
+Source,main.fact_unified_focus_billing,30000,30000,2194092.15514120,0,0E-8,PASS
+Staging,analytics.stg_cloud_billing,30000,30000,2194092.15514120,0,0E-8,PASS
+Intermediate,analytics.int_daily_cloud_cost,13448,30000,2194092.15514120,0,0E-8,PASS
+Daily Mart,analytics.mart_daily_cloud_cost,13448,30000,2194092.15514120,0,0E-8,PASS
+Account Mart,analytics.mart_account_cloud_cost,9,30000,2194092.15514120,0,0E-8,PASS
+Category Mart,analytics.mart_service_category_cost,15,30000,2194092.15514120,0,0E-8,PASS

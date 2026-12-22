@@ -1,0 +1,11 @@
+Metric,Value
+Source Billing Records,30000
+Total Effective Cost USD,2194092.15514120
+Reconciled Layers,6
+Provider Reconciliation Checks,18
+Successful dbt Models,5
+Passed dbt Tests,48
+Failed dbt Tests,0
+Success Rate,100%
+Financial Reconciliation,PASS
+Validation Timestamp UTC,2026-12-22T14:11:12.065844+00:00

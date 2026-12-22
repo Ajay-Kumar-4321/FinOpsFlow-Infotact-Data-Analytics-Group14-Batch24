@@ -1,0 +1,13 @@
+finopsflow_dbt:
+  target: dev
+
+  outputs:
+    dev:
+      type: duckdb
+      path: "../datasets/large_scale/finopsflow_analytics.duckdb"
+      schema: analytics
+      threads: 4
+
+      settings:
+        memory_limit: "1GB"
+        TimeZone: "UTC"

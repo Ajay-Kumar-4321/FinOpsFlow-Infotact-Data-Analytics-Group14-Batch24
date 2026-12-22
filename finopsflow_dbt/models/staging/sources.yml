@@ -1,0 +1,63 @@
+version: 2
+
+sources:
+  - name: cloud_billing
+    description: >
+      Unified AWS, Azure and GCP billing data
+      normalized into a FOCUS-aligned prototype schema.
+
+    database: finopsflow_analytics
+    schema: main
+
+    tables:
+      - name: fact_unified_focus_billing
+        description: >
+          Unified multi-cloud billing fact table
+          containing 30000 synthetic billing records.
+
+        columns:
+          - name: ProviderName
+            description: Cloud service provider.
+            data_tests:
+              - not_null
+              - accepted_values:
+                  arguments:
+                    values: ['AWS', 'Azure', 'GCP']
+
+          - name: ChargePeriodStart
+            description: Start of the billing charge period.
+            data_tests:
+              - not_null
+
+          - name: SubAccountId
+            description: Cloud subscription, account or project.
+            data_tests:
+              - not_null
+
+          - name: ServiceName
+            description: Name of the cloud service.
+            data_tests:
+              - not_null
+
+          - name: ServiceCategory
+            description: Standardized cloud service category.
+            data_tests:
+              - not_null
+
+          - name: ResourceId
+            description: Cloud resource identifier.
+            data_tests:
+              - not_null
+
+          - name: EffectiveCost
+            description: Normalized effective billing cost.
+            data_tests:
+              - not_null
+
+          - name: BillingCurrency
+            description: Currency used for cloud billing.
+            data_tests:
+              - not_null
+              - accepted_values:
+                  arguments:
+                    values: ['USD']

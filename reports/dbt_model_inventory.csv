@@ -1,0 +1,6 @@
+table_schema,table_name,table_type
+analytics,int_daily_cloud_cost,VIEW
+analytics,mart_account_cloud_cost,BASE TABLE
+analytics,mart_daily_cloud_cost,BASE TABLE
+analytics,mart_service_category_cost,BASE TABLE
+analytics,stg_cloud_billing,VIEW
