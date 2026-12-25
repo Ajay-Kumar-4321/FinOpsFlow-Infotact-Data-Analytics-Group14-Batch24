@@ -1,49 +1,37 @@
-# Power BI Day 7 – Advanced DAX
-
-## Topics Completed
-
-1. FILTER Function
-2. ALL vs ALLEXCEPT
-3. RANKX Function
-4. TOPN Function
-5. Dynamic Titles – DAX Measure
-6. Advanced Dashboard
-7. DAX Interview Practice
-
-## DAX Concepts
-
-### FILTER
-Filters rows based on conditions.
-
-### ALL
-Removes filters from a specified column or table.
-
-### ALLEXCEPT
-Removes filters except the specified column.
-
-### RANKX
-Provides ranking based on values.
-
-### TOPN
-Returns the top N rows based on a sorting expression.
-
-### Dynamic Title
-Uses SELECTEDVALUE, VAR, IF and ISBLANK.
-
-## Dashboard Work
-
-- Created Top 2 Services calculated table.
-- Created Table Visual.
-- Added Service and TotalCost columns.
-- Completed table formatting.
-
-## Top 2 Services Result
-
-| Service | TotalCost |
-|---|---:|
-| EC2 | 18000 |
-| Azure VM | 13500 |
-
-## Conclusion
-
-Completed Power BI Day 7 Advanced DAX practice.
+﻿# Power BI Day 7 - Advanced Dashboard Interactivity
+## Objective
+Improve the FinOpsFlow Power BI dashboard using interactive report features.
+## 1. Drill-through
+- Created a new report page named Cloud Detail.
+- Added Cloud field to the Drill-through section.
+- Enabled Keep all filters.
+## 2. Cloud Detail Page
+Created the following visuals:
+- Card: Selected Cloud Cost
+- Clustered Column Chart: Monthly Cost Trend
+- Table: Service-wise Cost Breakdown
+## 3. Drill-through Testing
+- Tested navigation from the Main Dashboard.
+- Verified that the selected Cloud details appear on Cloud Detail page.
+## 4. Back Button
+- Added a Back button to Cloud Detail page.
+- Tested navigation back to Main Dashboard.
+## 5. Report Page Tooltip
+- Created a page named Cloud Tooltip.
+- Configured the page as a Tooltip page.
+- Added a Total Cloud Cost Card.
+- Connected the Tooltip page to Monthly Cloud Cost Comparison chart.
+## 6. Final Validation
+- Cloud slicer updates KPI Cards.
+- Month slicer updates charts.
+- Drill-through navigation works.
+- Back button works.
+- Chart tooltip displays correctly.
+## Learning Outcomes
+- Understanding Drill-through.
+- Creating interactive report pages.
+- Configuring Back buttons.
+- Creating Report Page Tooltips.
+- Testing dashboard interactions.
+## Status
+Power BI Day 7 practical tasks completed.
