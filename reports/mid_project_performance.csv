@@ -1,0 +1,2 @@
+Engine,Records,Query,Threads,MemorySetting,ExecutionTimeSeconds,TotalCost,Validation
+DuckDB,1000000,Monthly Cost Aggregation,1,128MB,0.0994,25037732.20733039,PASS

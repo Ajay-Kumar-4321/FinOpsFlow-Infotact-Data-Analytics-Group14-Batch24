@@ -1,0 +1,12 @@
+Requirement,Status
+Provider identification,Implemented
+Billing and charge periods,Implemented
+Service categorization,Implemented
+Resource identification,Implemented
+Billing currency,Implemented
+Effective cost,Implemented with assumptions
+Billing account details,Synthetic values
+List and contracted costs,Synthetic assumptions
+Discounts and commitments,Not modeled
+Invoice reconciliation,Not implemented
+Full FOCUS v1.2 compliance,Not verified
