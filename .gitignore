@@ -32,3 +32,5 @@ data/*.duckdb
 data/processed/*.csv
 data/*.duckdb
 data/processed/*.csv
+data/raw/aws_cur.csv
+data/raw/azure_billing.csv
