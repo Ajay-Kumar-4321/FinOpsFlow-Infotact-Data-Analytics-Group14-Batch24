@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: business_usage
+    database: finopsflow_analytics
+    schema: main
+    tables:
+      - name: fact_business_usage

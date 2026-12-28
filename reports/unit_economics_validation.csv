@@ -1,0 +1,8 @@
+Test,Status
+Financial Reconciliation,PASS
+Daily Cost Reconciliation,PASS
+Missing Values,PASS
+Negative Allocated Costs,PASS
+Duplicate Date and Plan,PASS
+Active User-Days,PASS
+Transaction Reconciliation,PASS
