@@ -1,0 +1,10 @@
+Test,Status
+Total Allocated Cost,PASS
+Active User-Days,PASS
+Total Transactions,PASS
+Subscription Count,PASS
+Monthly Records,PASS
+Subscription Cost Reconciliation,PASS
+Monthly Cost Reconciliation,PASS
+Valid Cost Per User,PASS
+Valid Cost Per Transaction,PASS

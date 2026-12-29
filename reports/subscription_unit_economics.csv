@@ -1,0 +1,4 @@
+SubscriptionType,ActiveUserDays,Transactions,AllocatedCost,CostPerActiveUser,CostPerTransaction
+Basic,45200.0,219258.0,438446.4551847,9.7001,1.9997
+Free,33329.0,160573.0,319484.32394593,9.5858,1.9897
+Premium,25611.0,126917.0,250245.47195558,9.771,1.9717
