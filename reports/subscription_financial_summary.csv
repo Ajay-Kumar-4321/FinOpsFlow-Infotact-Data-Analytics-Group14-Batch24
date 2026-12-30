@@ -1,0 +1,4 @@
+SubscriptionType,Customers,EstimatedRevenue,ActiveUserDays,Transactions,RevenueSharePct,RevenuePerCustomer,RevenuePerActiveUserDay,AllocatedCost,CostSharePct,EstimatedContribution,CostPerCustomer,RevenueCoveragePct,ContributionMarginPct
+Basic,436,2835.3807,45200,219258,41.37,6.5032,0.0627,438446.4551847,43.49,-435611.07448470005,1005.6111,0.65,-15363.41
+Free,318,0.0,33329,160573,0.0,0.0,0.0,319484.32394593,31.69,-319484.32394593,1004.6677,0.0,
+Premium,246,4017.7034,25611,126917,58.63,16.3321,0.1569,250245.47195558,24.82,-246227.76855558,1017.258,1.61,-6128.57
