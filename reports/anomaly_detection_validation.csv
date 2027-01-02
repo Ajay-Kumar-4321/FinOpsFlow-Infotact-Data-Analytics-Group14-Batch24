@@ -1,0 +1,9 @@
+Test,Status
+Record count unchanged,PASS
+Anomaly count reconciliation,PASS
+Severity count reconciliation,PASS
+Sufficient historical data,PASS
+Valid anomaly threshold,PASS
+Valid excess cost,PASS
+Financial reconciliation,PASS
+No duplicate anomalies,PASS
