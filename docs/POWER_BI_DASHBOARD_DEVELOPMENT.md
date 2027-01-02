@@ -32,3 +32,32 @@
 
 ### Limitations
 Financial metrics are derived from synthetic datasets and estimated shared cloud cost allocation. Final slicer and navigation validation is pending.
+
+## January 2, 2027 – Dashboard Development and Validation
+
+### Cloud Cost Analysis Dashboard
+- Implemented four KPI cards to monitor cloud expenditure, average daily cost, provider count and billing records.
+- Developed monthly provider-wise expenditure analysis using stacked column charts.
+- Implemented service category, department, environment and regional cost analysis.
+- Added independent billing period, cloud provider and environment slicers.
+
+### Unit Economics Dashboard
+- Implemented allocated cloud cost, cost per active user, cost per transaction and customer count KPIs.
+- Developed monthly unit cost trend analysis.
+- Visualized subscription-level cost allocation and unit economics.
+- Compared estimated subscription revenue against allocated cloud expenditure.
+- Implemented a subscription performance matrix.
+
+### Dashboard Validation
+- Tested slicer interactions across all three dashboard pages.
+- Verified page navigation and filter reset functionality.
+- Validated KPI values against previously calculated analytical results.
+- Maintained consistent branding and visual formatting.
+
+### Remaining Work
+- Python-based cloud cost anomaly detection.
+- Anomaly Detection dashboard.
+- Cloud expenditure Sankey diagram.
+- Final project testing and documentation.
+
+Financial insights are based on synthetic billing and business usage datasets and should not be interpreted as actual business profitability.
